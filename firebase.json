@@ -1,0 +1,23 @@
+
+{
+  "hosting": {
+    "site": "ai-assistant-b49f9",
+    "rewrites": [
+      {
+        "source": "**",
+        "apphosting": {
+          "backendId": "focusly-app",
+          "region": "us-central1"
+        }
+      }
+    ],
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}
